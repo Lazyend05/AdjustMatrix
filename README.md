@@ -42,14 +42,14 @@ Example: `A * inv(P) * T(A)` → computes **A × P⁻¹ × Aᵀ**
 
 ### From Source | 源码运行
 ```bash
-git clone https://github.com/YOUR_USERNAME/AdjustMatrix.git
+git clone https://github.com/Lazyend05/AdjustMatrix.git
 cd AdjustMatrix
 pip install -r requirements.txt
 python main.py
 ```
 
 ### Pre-built EXE | 免安装版
-Download `AdjustMatrix.exe` from [Releases](https://github.com/YOUR_USERNAME/AdjustMatrix/releases). Double-click to run. No Python required. (~68 MB, bundles numpy + scipy)
+Download `AdjustMatrix.exe` from [Releases](https://github.com/Lazyend05/AdjustMatrix/releases). Double-click to run. No Python required. (~68 MB, bundles numpy + scipy)
 
 下载 `AdjustMatrix.exe`，双击运行。无需安装 Python。
 
@@ -141,7 +141,7 @@ AdjustMatrix/
 
 If you find this useful, please ⭐ star this repo!
 
-[![Star History Chart](https://api.star-history.com/svg?repos=YOUR_USERNAME/AdjustMatrix&type=Date)](https://star-history.com/#YOUR_USERNAME/AdjustMatrix&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Lazyend05/AdjustMatrix&type=Date)](https://star-history.com/#Lazyend05/AdjustMatrix&Date)
 
 ---
 
